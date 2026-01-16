@@ -14,7 +14,54 @@
       crossorigin="anonymous"
     />
   </head>
+
   <body>
+ 
+  <h1>🤥 Generador de Excusas</h1>
+  <p id="excusa">Haz clic para generar una excusa</p>
+  <button onclick="generarExcusa()">Generar excusa</button>
+
+  <script>
+    function generarExcusa() {
+      const sujetos = [
+        "Mi perro",
+        "El tráfico",
+        "Mi jefe",
+        "La alarma",
+        "El internet",
+        "Un extraterrestre"
+      ];
+
+      const acciones = [
+        "se comió",
+        "rompió",
+        "bloqueó",
+        "borró",
+        "destruyó",
+        "secuestró"
+      ];
+
+      const objetos = [
+        "mi tarea",
+        "mi coche",
+        "mi teléfono",
+        "el informe",
+        "mi computadora",
+        "mis llaves"
+      ];
+
+      const sujeto = sujetos[Math.floor(Math.random() * sujetos.length)];
+      const accion = acciones[Math.floor(Math.random() * acciones.length)];
+      const objeto = objetos[Math.floor(Math.random() * objetos.length)];
+
+      const excusa = `${sujeto} ${accion} ${objeto}.`;
+
+      document.getElementById("excusa").textContent = excusa;
+    }
+  </script>
+
+
+
     <!-- Write your HTML code here, you can delete everything withing the body tags -->
     <div class="container-fluid text-center">
       <h1 class="mt-5">Hello Rigo!</h1>
