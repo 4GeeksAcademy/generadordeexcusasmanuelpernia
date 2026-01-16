@@ -41,6 +41,15 @@
         "secuestró"
       ];
 
+      const tiempos = [
+        "hoy",
+        "ayer",
+        "ahora",
+        "la semana pasada",
+        "el mes pasado",
+        "hace tiempo"
+      ];
+
       const objetos = [
         "mi tarea",
         "mi coche",
@@ -50,11 +59,13 @@
         "mis llaves"
       ];
 
+
       const sujeto = sujetos[Math.floor(Math.random() * sujetos.length)];
       const accion = acciones[Math.floor(Math.random() * acciones.length)];
+      const tiempo = tiempos[Math.floor(Math.random() * tiempos.length)];
       const objeto = objetos[Math.floor(Math.random() * objetos.length)];
 
-      const excusa = `${sujeto} ${accion} ${objeto}.`;
+      const excusa = `${sujeto} ${accion} ${tiempo} ${objeto}.`;
 
       document.getElementById("excusa").textContent = excusa;
     }
