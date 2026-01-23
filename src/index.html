@@ -18,58 +18,12 @@
   <body>
  
   <h1>🤥 Generador de Excusas</h1>
-  <p id="excusa">Haz clic para generar una excusa</p>
-  <button onclick="generarExcusa()">Generar excusa</button>
 
-  <script>
-    function generarExcusa() {
-      const sujetos = [
-        "Mi perro",
-        "El tráfico",
-        "Mi jefe",
-        "La alarma",
-        "El internet",
-        "Un extraterrestre"
-      ];
+  <p id="excusa"></p>
+  
+  
 
-      const acciones = [
-        "se comió",
-        "rompió",
-        "bloqueó",
-        "borró",
-        "destruyó",
-        "secuestró"
-      ];
-
-      const tiempos = [
-        "hoy",
-        "ayer",
-        "ahora",
-        "la semana pasada",
-        "el mes pasado",
-        "hace tiempo"
-      ];
-
-      const objetos = [
-        "mi tarea",
-        "mi coche",
-        "mi teléfono",
-        "el informe",
-        "mi computadora",
-        "mis llaves"
-      ];
-
-
-      const sujeto = sujetos[Math.floor(Math.random() * sujetos.length)];
-      const accion = acciones[Math.floor(Math.random() * acciones.length)];
-      const tiempo = tiempos[Math.floor(Math.random() * tiempos.length)];
-      const objeto = objetos[Math.floor(Math.random() * objetos.length)];
-
-      const excusa = `${sujeto} ${accion} ${tiempo} ${objeto}.`;
-
-      document.getElementById("excusa").textContent = excusa;
-    }
-  </script>
+ 
 
 
 
